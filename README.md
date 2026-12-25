@@ -10,8 +10,6 @@ The project aims to identify maintenance hotspots and predict future
 bug-fix activity by combining repository mining, static code analysis
 and machine learning.
 
-> Status: Under active development
-
 ## Motivation
 
 Reading source code explains what a system does today. Understanding
