@@ -304,7 +304,7 @@ def validate_features(features):
 
 
 # 7. Main function
-def main():
+def main():  # pragma: no cover
 
     project_root = Path(__file__).resolve().parents[2]
 

@@ -124,7 +124,7 @@ def display_summary(df, commit_count):
 
 
 # 6. Main function
-def main():
+def main():  # pragma: no cover
 
     path = input("Enter repository path: ").strip().strip('"')
 
@@ -145,7 +145,7 @@ def main():
         print("Extracting commit history...\n")
 
         # Process only 20 commits during testing
-        data, commit_count = extract_commits(path, limit=10)
+        data, commit_count = extract_commits(path, limit=200)
 
         print("\nExtraction completed.")
 
