@@ -6,3 +6,7 @@ __pycache__/
 data/*.csv
 data/raw/
 data/processed/
+.vscode/
+.pytest_cache/
+.coverage
+htmlcov/
