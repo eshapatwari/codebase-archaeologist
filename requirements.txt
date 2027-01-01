@@ -1,7 +1,9 @@
 ﻿gitdb==4.0.12
 GitPython==3.2.1
 lizard==1.26.1
+matplotlib==3.11.2
 numpy==2.5.5
+networkx==3.7
 pandas==3.1.2
 pathspec==1.1.1
 PyDriller==2.12
